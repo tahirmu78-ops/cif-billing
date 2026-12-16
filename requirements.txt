@@ -1,7 +1,4 @@
-
-fastapi
-uvicorn[standard]
-pydantic
-requests
-stripe
-psycopg2-binary
+streamlit>=1.36.0
+requests>=2.31.0
+stripe>=9.0.0
+psycopg2-binary>=2.9.9
